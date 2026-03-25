@@ -12,7 +12,7 @@ st.write("Choose a model to predict the house prices in ames city limits")
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv(r"C:\Users\RAKSHITHA M\Downloads\Ames_Housing_Subset(in) (2).csv")
+    df = pd.read_csv("Ames_Housing_Subset.csv")
     return df
 
 df1=load_data()
